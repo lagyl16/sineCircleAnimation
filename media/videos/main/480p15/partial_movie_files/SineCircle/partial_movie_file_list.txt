@@ -1,0 +1,6 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/Dell/OneDrive/Documents/Desktop/Manimations/sine_circle/media/videos/main/480p15/partial_movie_files/SineCircle/1185818338_84519857_223132457.mp4'
+file 'file:C:/Users/Dell/OneDrive/Documents/Desktop/Manimations/sine_circle/media/videos/main/480p15/partial_movie_files/SineCircle/624642324_377420993_905731094.mp4'
+file 'file:C:/Users/Dell/OneDrive/Documents/Desktop/Manimations/sine_circle/media/videos/main/480p15/partial_movie_files/SineCircle/624642324_2367468051_3612695183.mp4'
+file 'file:C:/Users/Dell/OneDrive/Documents/Desktop/Manimations/sine_circle/media/videos/main/480p15/partial_movie_files/SineCircle/624642324_497335310_1901763949.mp4'
+file 'file:C:/Users/Dell/OneDrive/Documents/Desktop/Manimations/sine_circle/media/videos/main/480p15/partial_movie_files/SineCircle/624642324_4277570474_2760668030.mp4'
